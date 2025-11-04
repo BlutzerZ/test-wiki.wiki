@@ -61,15 +61,15 @@ Database:   PostgreSQL with row-level security
 ### 1. Before Starting Work
 
 1. Read [Software Vision](getting-started-Software-Vision.md) for context
-2. Check [User Story Map](User-Story-Map.md) for dependencies
+2. Check [User Story Map](project-planning-User-Story-Map.md) for dependencies
 3. Open relevant user story in [/stories](stories/) folder
-4. Review [Django + HTMX Coding Standards](standards/Django-HTMX-Coding-Standards.md)
+4. Review [Django + HTMX Coding Standards](development-guide-Django-HTMX-Coding-Standards.md)
 
 ### 2. During Development
 
-1. Follow [Django + HTMX Coding Standards](standards/Django-HTMX-Coding-Standards.md)
-2. Use components from [UI/UX Standards](standards/UI-UX-Standards.md)
-3. Reference [Database Schema](Database-Schema.md) for models
+1. Follow [Django + HTMX Coding Standards](development-guide-Django-HTMX-Coding-Standards.md)
+2. Use components from [UI/UX Standards](development-guide-UI-UX-Standards.md)
+3. Reference [Database Schema](development-guide-Database-Schema.md) for models
 4. Write tests covering data isolation (see standards doc)
 
 ### 3. Code Structure
@@ -92,7 +92,7 @@ templates/
 └── ...
 
 wiki/
-├── standards/   # Coding & design standards
+├── development-guide-   # Coding & design standards
 ├── stories/     # Individual user stories
 └── sprints/     # Sprint planning
 ```
@@ -117,21 +117,21 @@ git push origin feature/story-name
 
 ### For Backend Developers
 
-1. Start with [Django + HTMX Coding Standards](standards/Django-HTMX-Coding-Standards.md)
-2. Review [Database Schema](Database-Schema.md) for models
-3. Check [Technical Architecture](Technical-Architectures.md) for system design
+1. Start with [Django + HTMX Coding Standards](development-guide-Django-HTMX-Coding-Standards.md)
+2. Review [Database Schema](development-guide-Database-Schema.md) for models
+3. Check [Technical Architecture](getting-started-Technical-Architectures.md) for system design
 4. Read relevant user story for acceptance criteria
 
 ### For Frontend Developers
 
-1. Study [UI/UX Standards](standards/UI-UX-Standards.md)
-2. Understand HTMX patterns in [Django + HTMX Coding Standards](standards/Django-HTMX-Coding-Standards.md)
+1. Study [UI/UX Standards](development-guide-UI-UX-Standards.md)
+2. Understand HTMX patterns in [Django + HTMX Coding Standards](development-guide-Django-HTMX-Coding-Standards.md)
 3. Use component examples from standards docs
 4. Follow responsive design checklist
 
 ### For Product/Planning
 
-1. Check [User Story Map](User-Story-Map.md) for roadmap
+1. Check [User Story Map](project-planning-User-Story-Map.md) for roadmap
 2. Review [Sprint 1 Planning](sprints/Sprint-1.md) for current sprint
 3. See [Product Backlog](sprints/Backlog.md) for prioritization
 4. Reference individual stories for details
@@ -155,7 +155,7 @@ git push origin feature/story-name
 - Tablet: 640px - 1024px
 - Desktop: 1024px+
 
-See [UI/UX Standards](standards/UI-UX-Standards.md) for complete design system.
+See [UI/UX Standards](development-guide-UI-UX-Standards.md) for complete design system.
 
 ---
 
@@ -166,7 +166,7 @@ See [UI/UX Standards](standards/UI-UX-Standards.md) for complete design system.
 - Always filter by `request.user` in queries
 - Never query without user filter
 - Test data isolation in unit tests
-- See [Django + HTMX Coding Standards](standards/Django-HTMX-Coding-Standards.md#data-isolation) for examples
+- See [Django + HTMX Coding Standards](development-guide-Django-HTMX-Coding-Standards.md#data-isolation) for examples
 
 **Authentication:**
 
@@ -174,41 +174,16 @@ See [UI/UX Standards](standards/UI-UX-Standards.md) for complete design system.
 - Require `@login_required` on all views
 - Check user ownership on every object access
 
----
-
-## 📈 Current Status
-
-**Phase:** v1.0 Foundation (MVP)
-
-**Sprint 1 Goals:**
-
-- [ ] User authentication system
-- [ ] Multi-portfolio setup
-- [ ] Stock holdings CRUD
-- [ ] Cash reserve tracking
-- [ ] Dashboard with net worth
-
-**Next Phase (v2.0):**
-
-- Automated health checks
-- Rotation recommendations
-- Dividend deployment automation
-- DCA schedule execution
-
-See [Sprint 1 Planning](sprints/Sprint-1.md) for detailed breakdown.
-
----
-
 ## 📞 Getting Help
 
 **For Questions About:**
 
-- **Architecture & Design** → See [Technical Architecture](Technical-Architectures.md)
-- **Code Standards** → See [Django + HTMX Coding Standards](standards/Django-HTMX-Coding-Standards.md)
-- **UI/UX Components** → See [UI/UX Standards](standards/UI-UX-Standards.md)
-- **What to Build** → See [User Story Map](User-Story-Map.md) or specific story in [/stories](stories/)
+- **Architecture & Design** → See [Technical Architecture](getting-started-Technical-Architectures.md)
+- **Code Standards** → See [Django + HTMX Coding Standards](development-guide-Django-HTMX-Coding-Standards.md)
+- **UI/UX Components** → See [UI/UX Standards](development-guide-UI-UX-Standards.md)
+- **What to Build** → See [User Story Map](project-planning-User-Story-Map.md) or specific story in [/stories](stories/)
 - **Database Models** → See [Database Schema](Database-Schema.md)
-- **Feature Dependencies** → See [User Story Map](User-Story-Map.md) dependency section
+- **Feature Dependencies** → See [User Story Map](project-planning-User-Story-Map.md) dependency section
 
 ---
 
